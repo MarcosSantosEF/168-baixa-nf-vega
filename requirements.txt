@@ -1,0 +1,16 @@
+default_adapters @ git+https://github.com/Grupo-Figueiredo/default_rpa_adapters.git@main
+# webdriver_adapter @ git+https://github.com/Grupo-Figueiredo/webdriver_rpa_adapter.git@main
+pdf_adapter @ git+https://github.com/Grupo-Figueiredo/pdf_rpa_adapter.git@main
+sharepoint_adapter @ git+https://github.com/Grupo-Figueiredo/sharepoint_rpa_adapter.git@main
+# anticaptcha_adapter @ git+https://github.com/Grupo-Figueiredo/anticaptcha_rpa_adapter.git@main
+# data_transformation_adapter @ git+https://github.com/Grupo-Figueiredo/data_transformation_rpa_adapter.git@main
+# ftp_adapter @ git+https://github.com/Grupo-Figueiredo/ftp_rpa_adapter.git@main
+# image_processing_adapter @ git+https://github.com/Grupo-Figueiredo/image_processing_rpa_adapter.git@main
+# ocr_adapter @ git+https://github.com/Grupo-Figueiredo/ocr_rpa_adapter.git@main
+# system_adapter @ git+https://github.com/Grupo-Figueiredo/system_rpa_adapter.git@main
+# whatsapp_adapter @ git+https://github.com/Grupo-Figueiredo/whatsapp_rpa_adapter.git@main
+status_process_logistica_adapter @ git+https://github.com/Grupo-Figueiredo/status_process_logistica_rpa_adapter.git@main
+botcity-maestro-sdk
+nfelib
+brazilfiscalreport
+brazilfiscalreport[damdfe]
