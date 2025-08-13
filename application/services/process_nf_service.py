@@ -28,7 +28,7 @@ class ProcessNFService:
         full_pe_number = self.db_autom_repository.get_full_pe_number(pe_number)
         print(full_pe_number)
         with open(file_path, "rb") as file:
-            url = f"{config('url_filestash_documentos_aperam')}{full_pe_number}/notas/{nf_id}.pdf"
+            url = f"{config('url_filestash_documentos_aperam')}{full_pe_number}/notas/{full_pe_number}.pdf"
             print(url)
             response = requests.post(url, data=file)
             print(response.json())
